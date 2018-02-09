@@ -52,7 +52,7 @@ Little Endian order
 | 7      | bcdDFUHi               | 0x01    | fixed to 0x011A, gives the DFU specification number. This value differs from that specified in standard DFU rev1.1 |
 | 8,9,10 | ucDfuSignature (UFD)   | U,F,D   | fixed string of three unsigned characters (44h, 46h, 55h). In the file they appear in reverse order, allowing valid DFU files to be recognized |
 | 11     | bLength                | 0x10    | Length of the DFU suffix. Fixed to 0x10 (16) |
-| 12,13,14,15 | dwCRC             |         | CRC calculated over the whole file, except the CRC field |
+| 12,13,14,15 | dwCRC             | ```12 71 65 8E``` | As per the specification this should take the whole file except the CRC and calculate the CRC but it's not implemented and looks to be fixed for MD380/M390/MD2017 |
 
 ## DFU Images
 
