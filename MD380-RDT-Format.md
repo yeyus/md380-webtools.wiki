@@ -1,5 +1,14 @@
 ## Basic Information
-TODO
+
+| Key                           | Value            |
+|-------------------------------|------------------|
+| First Record offset (octets)  | ?           | 
+
+*Fields Format:*
+
+| Name                | Type           | Offset bits | Len bits | Notes                                          |
+|:--------------------|:---------------|------------:|---------:|:-----------------------------------------------|
+| Unique Device ID    | Byte           |             |          |   |
 
 ## General Setting
 TODO
@@ -8,6 +17,7 @@ TODO
 TODO
 
 ## Button Definitions
+
 ### Long Press Duration
 | Key                           | Value            |
 |-------------------------------|------------------|
