@@ -2,13 +2,22 @@
 
 | Key                           | Value            |
 |-------------------------------|------------------|
-| First Record offset (octets)  | ?           | 
+| First Record offset (octets)  | 0                | 
 
 *Fields Format:*
 
-| Name                | Type           | Offset bits | Len bits | Notes                                          |
+| Name                | Type           | Offset bytes| Len bytes | Notes                                          |
 |:--------------------|:---------------|------------:|---------:|:-----------------------------------------------|
-| Unique Device ID    | Byte           |             |          |   |
+| Model Name          | String         | 0x0         | 6        | "MD390 "                                       |
+| Hardware Version    | String         | 0x34        | 4        | 0x00010000 -> V01.00                           |
+| MCU Version         | BCD            | 0x40        | 4        | 0x53 0x01 0x30 0x20 => "S013.020"              |
+| Unique Device ID(1) | Byte           | 0x48        | 5        | 0x45004E0005 (LE) => 21479948357               |
+| Unique Device ID(2) | String         | 0x4D        | 7        | 0x51353438333835 (LE) => "Q548385"             |
+| Last Program Date   | BCD Date       | 0x2101      | 7        | 0x20 0x17 0x10 0x05 0x19 0x50 0x23 => "2017-10-05 19:50:23" |
+| CPS Software Ver.   | BCD            | 0x2108      | 4        | 0x00 0x01 0x03 0x06 => "V01.36" |
+| Frequency Range     | ?              | ?           | ?        | 136-174Mhz, 350-400Mhz, 400-480Mhz, 450-520Mhz |
+
+** Unique Device ID **: Composition rule is reverse(UDID2) + "00" + integer(UDID1)
 
 ## General Setting
 TODO
