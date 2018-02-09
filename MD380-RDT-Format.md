@@ -99,8 +99,26 @@ C8 01 01 00
 | Call              | Binary         | 16          | 8        | When in mode=digital => Contact Index 0x00-0xFF, when mode=analog => defaults to 0x01 and field is *disabled* |
 | Outro             | Fixed          | 24          | 8        | 0x00                                           |
 
+### Number Key Quick Access Contact
 
+| Key                           | Value            |
+|-------------------------------|------------------|
+| Maximum number of lines       | 9                |
+| First Record offset (octets)  | 0x2350           |
+| Record Length (octets)        | 0x2              |
+| Number of Records             | 9                | 
+| All records range             | 0x2339 - 0x2350  |
 
+Default state: 
+```
+?
+```
+
+*Fields Format:*
+
+| Name              | Type           | Offset bits | Len bits | Notes                                          |
+|:------------------|:---------------|------------:|---------:|:-----------------------------------------------|
+| ?             | ?          | ?           | ?        | ?                                           |
 
 ## Text Message
 TODO
