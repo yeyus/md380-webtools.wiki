@@ -104,24 +104,49 @@ C8 01 01 00
 | Key                           | Value            |
 |-------------------------------|------------------|
 | Maximum number of lines       | 9                |
-| First Record offset (octets)  | 0x2350           |
+| First Record offset (octets)  | 0x2351           |
 | Record Length (octets)        | 0x2              |
 | Number of Records             | 9                | 
-| All records range             | 0x2339 - 0x2350  |
+| All records range             | 0x2351 - 0x2364  |
 
 Default state: 
 ```
-?
+0x0000 => None
 ```
-
 *Fields Format:*
 
 | Name              | Type           | Offset bits | Len bits | Notes                                          |
 |:------------------|:---------------|------------:|---------:|:-----------------------------------------------|
-| ?             | ?          | ?           | ?        | ?                                           |
+| Contact in key 0  | 16LE           | 0           | 16       | little endian 0xA01 is decimal 266, 0 is none  |
+| Contact in key 1  | 16LE           | 16          | 16       | little endian 0xA01 is decimal 266, 0 is none  |
+| Contact in key 2  | 16LE           | 32          | 16       | little endian 0xA01 is decimal 266, 0 is none  |
+| Contact in key 3  | 16LE           | 48          | 16       | little endian 0xA01 is decimal 266, 0 is none  |
+| Contact in key 4  | 16LE           | 64          | 16       | little endian 0xA01 is decimal 266, 0 is none  |
+| Contact in key 5  | 16LE           | 80          | 16       | little endian 0xA01 is decimal 266, 0 is none  |
+| Contact in key 6  | 16LE           | 96          | 16       | little endian 0xA01 is decimal 266, 0 is none  |
+| Contact in key 7  | 16LE           | 112         | 16       | little endian 0xA01 is decimal 266, 0 is none  |
+| Contact in key 8  | 16LE           | 128         | 16       | little endian 0xA01 is decimal 266, 0 is none  |
+| Contact in key 9  | 16LE           | 144         | 16       | little endian 0xA01 is decimal 266, 0 is none  |
 
 ## Text Message
-TODO
+
+| Key                           | Value            |
+|-------------------------------|------------------|
+| Maximum number of lines       | 50               |
+| First Record offset (octets)  | 0x23A5           |
+| Record Length (octets)        | 0x120 (288)      |
+| Number of Records             | 0x32             | 
+| All records range             | 0x23A5 - 0x5BE5  |
+
+Default state: 
+```
+0x0000...
+```
+*Fields Format:*
+
+| Name              | Type           | Offset bits | Len bits | Notes                                          |
+|:------------------|:---------------|------------:|---------:|:-----------------------------------------------|
+| Text              | Unicode        | 0           | 2304     | 144 characters                                 |
 
 ## Privacy Setting
 TODO
