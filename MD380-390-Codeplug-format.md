@@ -9,7 +9,8 @@
 | Name                | Type           | Offset bytes| Len bytes | Notes                                          |
 |:--------------------|:---------------|------------:|---------:|:-----------------------------------------------|
 | Model Name          | String         | 0x0         | 6        | "MD390 "                                       |
-| Frequency Range     | BCD            | 0x14        | 4        | ```60 13 40 17``` => 136-174Mhz, ```00 35 00 40``` => 350-400Mhz, ```00 40 00 48``` => 400-480Mhz, ```00 45 00 52``` => 450-520Mhz |
+| Band 1 .            | BCD            | 0x14        | 4        |  => , ```00 35 00 40``` => 350-400Mhz, ```00 40 00 48``` => 400-480Mhz, ```00 45 00 52``` => 450-520Mhz |
+| Band 2              | BCD            | 0x18        | 4        | ```60 13 40 17``` => 136-174Mhz, ```00 35 00 40``` => 350-400Mhz, ```00 40 00 48``` => 400-480Mhz, ```00 45 00 52``` => 450-520Mhz |
 | Hardware Version    | String         | 0x34        | 4        | 0x00010000 -> V01.00                           |
 | MCU Version         | BCD            | 0x40        | 4        | 0x53 0x01 0x30 0x20 => "S013.020"              |
 | Unique Device ID(1) | Byte           | 0x48        | 5        | 0x45004E0005 (LE) => 21479948357               |
@@ -17,8 +18,12 @@
 | Last Program Date   | BCD Date       | 0x2101      | 7        | 0x20 0x17 0x10 0x05 0x19 0x50 0x23 => "2017-10-05 19:50:23" |
 | CPS Software Ver.   | BCD            | 0x2108      | 4        | 0x00 0x01 0x03 0x06 => "V01.36" |
 
-
 ** Unique Device ID **: Composition rule is reverse(UDID2) + "00" + integer(UDID1)
+
+### Band encoding
+| Value             | Band Limits |
+|-------------------|-------------|
+| ```60 13 40 17``` | 136-174Mhz  |
 
 ## General Setting
 TODO
