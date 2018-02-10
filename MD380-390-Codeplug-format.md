@@ -9,6 +9,7 @@
 | Name                | Type           | Offset bytes| Len bytes | Notes                                          |
 |:--------------------|:---------------|------------:|---------:|:-----------------------------------------------|
 | Model Name          | String         | 0x0         | 6        | "MD390 "                                       |
+| unknown             | ?              | 0x10        | 4        | ```21 02 00 52```, ```20 02 FF 33```, ```20 02 00 52``` |
 | Band 1              | BCD            | 0x14        | 4        | [Band encoding](https://github.com/yeyus/md380-webtools/wiki/MD380-390-Codeplug-format#band-encoding) |
 | Band 2              | BCD            | 0x18        | 4        | [Band encoding](https://github.com/yeyus/md380-webtools/wiki/MD380-390-Codeplug-format#band-encoding) |
 | Hardware Version    | String         | 0x34        | 4        | 0x00010000 -> V01.00                           |
