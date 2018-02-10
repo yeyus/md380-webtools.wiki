@@ -8,7 +8,7 @@
 
 | Name                | Type           | Offset bytes| Len bytes | Notes                                          |
 |:--------------------|:---------------|------------:|---------:|:-----------------------------------------------|
-| Model Name          | String         | 0x0         | 6        | "MD390 "                                       |
+| Model Name          | String         | 0x0         | 6        | "MD390\0" null terminated string                                       |
 | unknown             | ?              | 0x10        | 1        | ```20```, ```21``` in MD2017 |
 | Band 1 index        | binary         | 0x11        | 1        | [Band encoding](https://github.com/yeyus/md380-webtools/wiki/MD380-390-Codeplug-format#band-encoding) |
 | Band 2 index        | binary         | 0x12        | 1        | [Band encoding](https://github.com/yeyus/md380-webtools/wiki/MD380-390-Codeplug-format#band-encoding) |
