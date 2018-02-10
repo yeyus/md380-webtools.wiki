@@ -48,7 +48,7 @@ TODO
 | Key                           | Value            |
 |-------------------------------|------------------|
 | Maximum number of lines       | 1                |
-| First Record offset (octets)  | 0x2336           |
+| First Record offset (octets)  | 0x2211           |
 | Record Length (octets)        | 0x1              |
 | Number of Records             | 1                | 
 
@@ -68,7 +68,7 @@ Mode = none
 | Key                           | Value            |
 |-------------------------------|------------------|
 | Maximum number of lines       | 4                |
-| First Record offset (octets)  | 0x2327           |
+| First Record offset (octets)  | 0x2202           |
 | Record Length (octets)        | 0x1              |
 | Number of Records             | 4                | 
 
@@ -113,10 +113,10 @@ Mode = none
 | Key                           | Value            |
 |-------------------------------|------------------|
 | Maximum number of lines       | 6                |
-| First Record offset (octets)  | 0x2339           |
+| First Record offset (octets)  | 0x2214           |
 | Record Length (octets)        | 0x4              |
 | Number of Records             | 6                | 
-| All records range             | 0x2339 - 0x2350  |
+| All records range             | 0x2214 - 0x222B  |
 
 Default state: 
 ```
@@ -140,10 +140,10 @@ C8 01 01 00
 | Key                           | Value            |
 |-------------------------------|------------------|
 | Maximum number of lines       | 9                |
-| First Record offset (octets)  | 0x2351           |
+| First Record offset (octets)  | 0x222C           |
 | Record Length (octets)        | 0x2              |
 | Number of Records             | 9                | 
-| All records range             | 0x2351 - 0x2364  |
+| All records range             | 0x222C - 0x223F  |
 
 Default state: 
 ```
@@ -169,10 +169,10 @@ Default state:
 | Key                           | Value            |
 |-------------------------------|------------------|
 | Maximum number of lines       | 50               |
-| First Record offset (octets)  | 0x23A5           |
+| First Record offset (octets)  | 0x2280           |
 | Record Length (octets)        | 0x120 (288)      |
 | Number of Records             | 0x32             | 
-| All records range             | 0x23A5 - 0x5BE5  |
+| All records range             | 0x2280 - 0x5AC0  |
 
 Default state: 
 ```
@@ -191,10 +191,10 @@ Default state:
 | Key                           | Value            |
 |-------------------------------|------------------|
 | Maximum number of lines       | 16               |
-| First Record offset (octets)  | 0x5C75           |
+| First Record offset (octets)  | 0x5B50           |
 | Record Length (octets)        | 0x2              |
 | Number of Records             | 0x10 (16)        | 
-| All records range             | 0x5C75 - 0x5C94  |
+| All records range             | 0x5B50 - 0x5B6F  |
 
 Default state: 
 ```
@@ -226,10 +226,10 @@ Default state:
 | Key                           | Value            |
 |-------------------------------|------------------|
 | Maximum number of lines       | 8                |
-| First Record offset (octets)  | 0x5BE5           |
+| First Record offset (octets)  | 0x5AC0           |
 | Record Length (octets)        | 0x10 (16)        |
 | Number of Records             | 0x08             | 
-| All records range             | 0x5BE5 - 0x5C64  |
+| All records range             | 0x5AC0 - 0x5B3F  |
 
 Default state: 
 ```
