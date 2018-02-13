@@ -1,5 +1,6 @@
 ## Table of Entities
 
+0. [Basic Information](https://github.com/yeyus/md380-webtools/wiki/MD389---Basic-Information)
 1. [General Setting](https://github.com/yeyus/md380-webtools/wiki/MD389---General-Settings)
 2. [Menu Item](https://github.com/yeyus/md380-webtools/wiki/MD389---Menu-Items)
 3. [Button Definitions](https://github.com/yeyus/md380-webtools/wiki/MD389---Button-Definitions)
