@@ -33,7 +33,7 @@
 | Lone Worker Response Time | Binary | 640     | 8        |                                                |
 | Lone Worker Reminder Time | Binary | 648     | 8        |                                                |
 | Scan Digital Hang Time | Binary | 664        | 8        | time(ms) = X * 5, where 5 <= X <= 100 , default 10 |
-| Analog Digital Hang Time | Binary | 672      | 8        | time(ms) = X * 5, where 5 <= X <= 100 , default 10 |
+| Scan Analog Hang Time | Binary | 672      | 8        | time(ms) = X * 5, where 5 <= X <= 100 , default 10 |
 | ?                   | ?        | 680         | 8        | ?                                              |
 | Keypad Lock Time    | Binary   | 688         | 8        | 1=5s, 2=10s, 3=15s, 0xFF=manual                |
 | Operation mode      | Binary   | 696         | 8        | 0 = MR, 0xFF = Channel                         |
