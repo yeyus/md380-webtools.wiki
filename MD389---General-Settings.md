@@ -12,8 +12,8 @@
 
 | Name                | Type     | Offset bits | Len bits | Notes                                          |
 |:--------------------|:---------|------------:|---------:|:-----------------------------------------------|
-| Screen line 1       | Unicode  | 0           | 160      | 10 characters                                  |
-| Screen line 2       | Unicode  | 160         | 160      | 10 characters                                  |
+| Screen line 1       | UCS2     | 0           | 160      | 10 characters                                  |
+| Screen line 2       | UCS2     | 160         | 160      | 10 characters                                  |
 | Monitor Type        | Binary   | 515         | 1        | 0 => silent, 1 => open squelch                 |
 | Disable All LEDS    | Binary   | 517         | 1        | 0 => off, 1 => on                              |
 | Talk Permit Tone    | Binary   | 520         | 2        | 0 => none, 1 => digital, 2 => analog, 3 => booth |
@@ -40,6 +40,6 @@
 | Power On Password   | Reverse BCD | 704      | 32       | 8 digits                                       |
 | Radio Programming Password | Reverse BCD | 736 | 32     | 8 digits                                       |
 | PC Programming Password | ASCII | 768        | 64       | Converted to lower case; if not set, set all to 0xFF |
-| Radio Name          | Unicode  | 896         | 256      | Max length. 16 char                            |
+| Radio Name          | UCS2     | 896         | 256      | Max length. 16 char                            |
 
 Information obtained from [IZ2UUF's website](http://www.iz2uuf.net/wp/index.php/2016/06/04/tytera-dm380-codeplug-binary-format/).
