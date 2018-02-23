@@ -27,13 +27,13 @@
 | TX Preamble         | Binary   | 576         | 8        | preamble(ms) = X*60, where 0 <= X <= 144       |
 | Group Call Hang Time | Binary   | 584        | 8        | hang time(ms) = X*100, where 0 <= X <= 70 increment by 5 |
 | Private Call Hang Time | Binary | 592        | 8        | hang time(ms) = X*100, where 0 <= X <= 70 increment by 5 |
-| Vox Sensitivity       | Binary   | 600       | 8        |                                                |
+| Vox Sensitivity       | Binary   | 600       | 8        | vox = X, where 1 <= X <= 10                    |
 | Receiver Low Battery Interval | Binary | 624 | 8        | interval(s) = X * 5, where 0 <= X <= 127       |
-| Call Alert Tone     | Binary   | 632         | 8        |                                                |
-| Lone Worker Response Time | Binary | 640     | 8        |                                                |
-| Lone Worker Reminder Time | Binary | 648     | 8        |                                                |
-| Scan Digital Hang Time | Binary | 664        | 8        | time(ms) = X * 5, where 5 <= X <= 100 , default 10 |
-| Scan Analog Hang Time | Binary | 672      | 8        | time(ms) = X * 5, where 5 <= X <= 100 , default 10 |
+| Call Alert Tone     | Binary   | 632         | 8        | 0 => continue, duration(s) = X * 5, where 0 <= X <= 240 |
+| Lone Worker Response Time | Binary | 640     | 8        | time(min) = X, where 0 <= X <= 255             |
+| Lone Worker Reminder Time | Binary | 648     | 8        | time(s) = X, where 0 <= X <= 255               |
+| Scan Digital Hang Time | Binary | 664        | 8        | time(ms) = X * 100, where 5 <= X <= 100 , default 10 |
+| Scan Analog Hang Time | Binary | 672         | 8        | time(ms) = X * 100, where 5 <= X <= 100 , default 10 |
 | ?                   | ?        | 680         | 8        | ?                                              |
 | Keypad Lock Time    | Binary   | 688         | 8        | 1=5s, 2=10s, 3=15s, 0xFF=manual                |
 | Operation mode      | Binary   | 696         | 8        | 0 = MR, 0xFF = Channel                         |
