@@ -28,7 +28,7 @@
 | Group Call Hang Time | Binary   | 584        | 8        | hang time(ms) = X*100, where 0 <= X <= 70 increment by 5 |
 | Private Call Hang Time | Binary | 592        | 8        | hang time(ms) = X*100, where 0 <= X <= 70 increment by 5 |
 | Vox Sensitivity       | Binary   | 600       | 8        |                                                |
-| Receiver Low Battery Interval | Binary | 624 | 8        | interval(s) = X * 8, where 0 <= X <= 127       |
+| Receiver Low Battery Interval | Binary | 624 | 8        | interval(s) = X * 5, where 0 <= X <= 127       |
 | Call Alert Tone     | Binary   | 632         | 8        |                                                |
 | Lone Worker Response Time | Binary | 640     | 8        |                                                |
 | Lone Worker Reminder Time | Binary | 648     | 8        |                                                |
