@@ -24,6 +24,25 @@ Default state:
 | Contacts - Edit     | Binary         | 13          | 1        | 0 => off, 1 => on                              |
 | Contacts - Call Alert | Binary       | 14          | 1        | 0 => off, 1 => on                              |
 | Text Messages       | Binary         | 15          | 1        | 0 => off, 1 => on                              |
+| Utilities - Tone or Alert | Binary   | 16          | 1        | 0 => off, 1 => on                              |
+| Utilities - Talkaround | Binary      | 17          | 1        | 0 => off, 1 => on                              |
+| Call Log - Outgoing Radio | Binary   | 18          | 1        | 0 => off, 1 => on                              |
+| Call Log - Answered | Binary         | 19          | 1        | 0 => off, 1 => on                              |
+| Call Log - Missed   | Binary         | 20          | 1        | 0 => off, 1 => on                              |
+| Scan - Edit List    | Binary         | 21          | 1        | 0 => off, 1 => on                              |
+| Scan - Scan         | Binary         | 22          | 1        | 0 => off, 1 => on                              |
 | Contacts - Program Key | Binary      | 23          | 1        | 0 => off, 1 => on                              |
+| Utilities - Vox     | Binary         | 24          | 1        | 0 => off, 1 => on                              |
+| Unknown             | Binary         | 25          | 1        | Fixed to ```0```                               |
+| Utilities - Squelch | Binary         | 26          | 1        | 0 => off, 1 => on                              |
+| Utilities - LED Indicator | Binary   | 27          | 1        | 0 => off, 1 => on                              |
+| Utilities - Keyboard Lock | Binary   | 28          | 1        | 0 => off, 1 => on                              |
+| Utilities - Intro Screen | Binary    | 29          | 1        | 0 => off, 1 => on                              |
+| Utilities - Backlight | Binary       | 30          | 1        | 0 => off, 1 => on                              |
+| Utilities - Power   | Binary         | 31          | 1        | 0 => off, 1 => on                              |
+| Utilities - GPS     | Binary         | 36          | 1        | 0 => off, 1 => on                              |
+| Utilities - Program Radio | Binary   | 37          | 1        | 0 => off, 1 => on                              |
+| Utilities - Display Mode | Binary    | 38          | 1        | 0 => off, 1 => on                              |
+| Utilities - Password and Lock | Binary | 39        | 1        | 0 => off, 1 => on                              |
 
 
