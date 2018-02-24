@@ -3,8 +3,8 @@
 | Key                           | Value            |
 |-------------------------------|------------------|
 | Maximum number of lines       | 1                |
-| First Record offset (octets)  | 0x21F0 (0x2315)  |
-| Record Length (octets)        | 0x1              |
+| First Record offset (octets)  | 0x21F0           |
+| Record Length (octets)        | 5                |
 | Number of Records             | 1                | 
 
 Default state: 
