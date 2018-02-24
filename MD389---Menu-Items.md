@@ -40,6 +40,10 @@ Default state:
 | Utilities - Intro Screen | Binary    | 29          | 1        | 0 => off, 1 => on                              |
 | Utilities - Backlight | Binary       | 30          | 1        | 0 => off, 1 => on                              |
 | Utilities - Power   | Binary         | 31          | 1        | 0 => off, 1 => on                              |
+| Unknown             | Binary         | 32          | 1        | Fixed to ```1```                               |
+| Unknown             | Binary         | 33          | 1        | Fixed to ```1```                               |
+| Unknown             | Binary         | 34          | 1        | Fixed to ```1```                               |
+| Unknown             | Binary         | 35          | 1        | Fixed to ```1```                               |
 | Utilities - GPS     | Binary         | 36          | 1        | 0 => off, 1 => on                              |
 | Utilities - Program Radio | Binary   | 37          | 1        | 0 => off, 1 => on                              |
 | Utilities - Display Mode | Binary    | 38          | 1        | 0 => off, 1 => on                              |
