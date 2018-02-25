@@ -44,8 +44,8 @@ Default state:
 | Unknown             | Binary         | 33          | 1        | Fixed to ```1```                               |
 | Unknown             | Binary         | 34          | 1        | Fixed to ```1```                               |
 | Unknown             | Binary         | 35          | 1        | Fixed to ```1```                               |
-| Utilities - GPS     | Binary         | 36          | 1        | 0 => off, 1 => on                              |
-| Utilities - Program Radio | Binary   | 37          | 1        | 0 => off, 1 => on                              |
+| Utilities - GPS     | Binary         | 36          | 1        | 1 => off, 0 => on                              |
+| Utilities - Program Radio | Binary   | 37          | 1        | 1 => off, 0 => on                              |
 | Utilities - Display Mode | Binary    | 38          | 1        | 0 => off, 1 => on                              |
 | Utilities - Password and Lock | Binary | 39        | 1        | 0 => off, 1 => on                              |
 
