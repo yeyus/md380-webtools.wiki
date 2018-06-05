@@ -1,5 +1,7 @@
 ## Button Definitions
 
+Also available as spreadsheet https://docs.google.com/spreadsheets/d/1yxdO953zJwBjz414HsBpqYIBLbzWCyL7zfeYX0kMFy8
+
 ### Long Press Duration
 | Key                           | Value            |
 |-------------------------------|------------------|
