@@ -26,15 +26,15 @@
 | Key                           | Value            |
 |-------------------------------|------------------|
 | Maximum number of lines       | 32               |
-| First Record offset (octets)  | 0x2202           |
-| Record Length (octets)        | 0x1              |
-| Number of Records             | 4                | 
+| First Record offset (octets)  | 0x5B80           |
+| Record Length (octets)        | 0x32+?           |
+| Number of Records             | 32               | 
 
 *Fields Format:*
 
 | Name                        | Type           | Offset bits | Len bits | Notes                                          |
 |:----------------------------|:---------------|------------:|---------:|:-----------------------------------------------|
-| Remote Monitor Duration (s) | Byte           | 0 (0x5C96)  | 8        |  10 <= X <= 120, incr: 10                    |
-| Tx Sync Wakeup TOT (ms)     | Byte           | 8           | 8        |  * See values table                            |
+| System Name                 | UTF16          | 0           | 256      |                                        |
+| Revert Channel              | Byte           | 288         | 16       |  LittleEndian                          |
 | Side Button 2 (Short Press) | Byte           | 16          | 8        |  * See values table                            |
 | Side Button 2 (Long  Press) | Byte           | 24          | 8        |  * See values table                            |
