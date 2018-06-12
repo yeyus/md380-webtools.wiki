@@ -27,7 +27,7 @@
 |-------------------------------|------------------|
 | Maximum number of lines       | 32               |
 | First Record offset (octets)  | 0x5B80           |
-| Record Length (octets)        | 0x32+?           |
+| Record Length (octets)        | 0x2A             |
 | Number of Records             | 32               | 
 
 *Fields Format:*
