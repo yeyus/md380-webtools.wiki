@@ -27,7 +27,7 @@
 |-------------------------------|------------------|
 | Maximum number of lines       | 32               |
 | First Record offset (octets)  | 0x5B80           |
-| Record Length (octets)        | 0x2A             |
+| Record Length (octets)        | 0x28             |
 | Number of Records             | 32               | 
 
 *Fields Format:*
@@ -35,16 +35,15 @@
 | Name                        | Type           | Offset bits | Len bits | Notes                                  |
 |:----------------------------|:---------------|------------:|---------:|:---------------------------------------|
 | System Name                 | UTF16          | 0           | 256      |  Default: (System%d)                   |
-| Revert Channel              | Byte           | 256         | 16       |  LittleEndian Default: none - 0x000    |
-| Alarm Type                  | BitMask        | 272         | 2        |  See list                              |
-| Fixed                       | Fixed          | 274         | 2        |  0b11                                  |
-| Alarm Mode                  | BitMask        | 276         | 2        |  See list                              |
-| Fixed                       | Fixed          | 278         | 2        |  0b01                                  |
-| Impolite Retries            | Byte           | 280         | 8        |  0 <= X <= 15, Default: 15             |
-| Polite Retries              | Byte           | 288         | 8        |  0 <= X <= 14, Default: 5, 15 => Infinite |
-| Hot Mic Duration (s)        | Byte           | 296         | 8        |  10 <= X <= 120, Incr: 10, Default: 10 |
-| Revert Channel              | Uint16LE       | 304         | 16       |  Little Endian, Default: 0 (None)      |
-| Fixed                       | Fixed          | 320         | 16       |  0xFFFF                                |
+| Alarm Type                  | BitMask        | 256         | 2        |  See list                              |
+| Fixed                       | Fixed          | 258         | 2        |  0b11                                  |
+| Alarm Mode                  | BitMask        | 260         | 2        |  See list                              |
+| Fixed                       | Fixed          | 262         | 2        |  0b01                                  |
+| Impolite Retries            | Byte           | 264         | 8        |  0 <= X <= 15, Default: 15             |
+| Polite Retries              | Byte           | 272         | 8        |  0 <= X <= 14, Default: 5, 15 => Infinite |
+| Hot Mic Duration (s)        | Byte           | 280         | 8        |  10 <= X <= 120, Incr: 10, Default: 10 |
+| Revert Channel              | Uint16LE       | 288         | 16       |  Little Endian, Default: 0 (None)      |
+| Fixed                       | Fixed          | 304         | 16       |  0xFFFF                                |
 
 *Alarm Type:*
 
