@@ -32,9 +32,33 @@
 
 *Fields Format:*
 
-| Name                        | Type           | Offset bits | Len bits | Notes                                          |
-|:----------------------------|:---------------|------------:|---------:|:-----------------------------------------------|
-| System Name                 | UTF16          | 0           | 256      |                                        |
-| Revert Channel              | Byte           | 288         | 16       |  LittleEndian                          |
-| Side Button 2 (Short Press) | Byte           | 16          | 8        |  * See values table                            |
-| Side Button 2 (Long  Press) | Byte           | 24          | 8        |  * See values table                            |
+| Name                        | Type           | Offset bits | Len bits | Notes                                  |
+|:----------------------------|:---------------|------------:|---------:|:---------------------------------------|
+| System Name                 | UTF16          | 0           | 256      |  Default: (System%d)                   |
+| Revert Channel              | Byte           | 256         | 16       |  LittleEndian Default: none - 0x000    |
+| Alarm Type                  | BitMask        | 272         | 2        |  See list                              |
+| Fixed                       | Fixed          | 274         | 2        |  0b11                                  |
+| Alarm Mode                  | BitMask        | 276         | 2        |  See list                              |
+| Fixed                       | Fixed          | 278         | 2        |  0b01                                  |
+| Impolite Retries            | Byte           | 280         | 8        |  0 <= X <= 15, Default: 15             |
+| Polite Retries              | Byte           | 288         | 8        |  0 <= X <= 14, Default: 5, 15 => Infinite |
+| Hot Mic Duration (s)        | Byte           | 296         | 8        |  10 <= X <= 120, Incr: 10, Default: 10 |
+| Revert Channel              | Uint16LE       | 304         | 16       |  Little Endian, Default: 0 (None)      |
+| Fixed                       | Fixed          | 320         | 16       |  0xFFFF                                |
+
+*Alarm Type:*
+
+| Value | Description |
+|------:|:------------|
+| 00    | Disabled    |
+| 01    | Regular (default) |
+| 02    | Silent      |
+| 03    | Silent w/ Voice |
+
+*Alarm Mode:*
+
+| Value | Description |
+|------:|:------------|
+| 00    | Emergency Alarm (default) |
+| 01    | Emergency Alarm w/call |
+| 02    | Emergency Alarm w/voice to follow |
