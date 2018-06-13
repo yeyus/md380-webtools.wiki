@@ -18,3 +18,12 @@
 | Call Receive Tone           | Bit            | 29          | 1        |  0: Off 1: On                          |
 | Fixed                       | Fixed          | 30          | 2        |  0b11                                  |
 | Contact Name                | UTF16Le        | 32          | 256      |  Default: 0                            |
+
+*Call Type:*
+
+| Value | Description   |
+|------:|:--------------|
+| 00    | When not set    |
+| 01    | Group Call (default) |
+| 02    | Private Call  |
+| 03    | All Call (when set Contact ID => 0xFFFFFF |
