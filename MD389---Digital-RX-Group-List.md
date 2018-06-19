@@ -14,4 +14,4 @@
 | Name                        | Type           | Offset bits | Len bits | Notes                                  |
 |:----------------------------|:---------------|------------:|---------:|:---------------------------------------|
 | Rx Group Name               | UTF16Le        | 0           | 256      |  Default: 0                            |
-| Contact Index (x32)         | UInt16LE       | 256+(x*16)  | 16       |  Little Endian, Default: 0x0000 (None) |
+| Contact Index (x32)         | UInt16LE       | 256+(x*32)  | 16       |  Little Endian, Default: 0x0000 (None) |
