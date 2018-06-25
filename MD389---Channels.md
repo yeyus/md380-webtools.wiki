@@ -14,11 +14,11 @@
 | Name                        | Type           | Offset bits | Len bits | Notes                                  |
 |:----------------------------|:---------------|------------:|---------:|:---------------------------------------|
 | Mode                        | Bit            | 0           | 2        | See table                              |
-| Fixed                       | Bit            | 2           | 1        | `0`                                    |
+| Fixed                       | Bit            | 2           | 1        | `0b0`                                    |
 | Bandwidth                   | Bit            | 3           | 1        | 0: 12.5Khz (default), 1: 25Khz         |
 | Auto Scan                   | Bit            | 4           | 1        | 0: Off (default), 1: On                |
 | Squelch                     | Bit            | 5           | 1        | 0: Tight (default), 1: Normal          |
-| Fixed                       | Bit            | 6           | 1        | `1`                                    |
+| Fixed                       | Bit            | 6           | 1        | `0b1`                                    |
 | Lone Worker                 | Bit            | 7           | 1        | 0: Off (default), 1: On                |
 | Allow Talkaround            | Bit            | 8           | 1        | 0: Off (default), 1: On                |
 | Rx Only                     | Bit            | 9           | 1        | 0: Off (default), 1: On                |
@@ -30,12 +30,26 @@
 | Private Call Confirmed      | Bit            | 22          | 1        | 0: Off (default), 1: On                |
 | Data Call Confirmed         | Bit            | 23          | 1        | 0: Off (default), 1: On                |
 | Rx Ref Frequency            | Bit            | 24          | 2        | See Table                              |
-| Fixed                       | Bit            | 26          | 1        | `0`                                    |
+| Fixed                       | Bit            | 26          | 1        | `0b0`                                    |
 | Emergency Alarm Ack         | Bit            | 27          | 1        | 0: Off (default), 1: On                |
-| Fixed                       | Bit            | 28          | 2        | `10`                                   |
+| Fixed                       | Bit            | 28          | 2        | `0b10`                                   |
 | Compressed UDP Data Header  | Bit            | 30          | 1        | 1: Off (default), 0: On                |
 | Display PTT ID              | Bit            | 31          | 1        | 1: Off (default), 0: On                |
-
+| Tx Ref Frequency            | Bit            | 32          | 2        | See Table                              |
+| Reverse Burst/Turn Off Code | Bit            | 34          | 1        | 0: Off (default), 1: On                |
+| QT Reverse                  | Bit            | 35          | 1        | 0: Off (default), 1: On                |
+| Vox                         | Bit            | 36          | 1        | 0: Off (default), 1: On                |
+| Power Setting               | Bit            | 37          | 1        | 0: Low (default), 1: High              |
+| Admin Criteria              | Bit            | 38          | 2        | See Table                              |
+| Fixed                       | Bit            | 40          | 8        | `0xC3`                                 |
+| Contact Index               | UInt16LE       | 48          | 16       | Default: `0x0000`                      |
+| TOT (s)                     | Byte           | 64          | 8        | 1 <= x*15 <= 37, Default: 0x0C, Incr: 1, when unset 0x00 |
+| TOT Rekey Delay (s)         | Byte           | 72          | 8        | 0 <= x <= 255, Default: 0, Incr: 1     |
+| Emergency System Index      | Byte           | 80          | 8        | Default: 0                             |
+| Scan List Index             | Byte           | 88          | 8        | Default: 0                             |
+| Rx Group List Index         | Byte           | 96          | 8        | Default: 0                             |
+| Fixed                       | Byte           | 104         | 8        | `0x00` when unset, `0x01` when set     |
+| Analog Decode               | BitSet         | 112         | 8        | 0-7 can be set independently           |
 
 | Signal Hold Time (ms)       | Byte           | 312         | 8        | 2 <= x*25 <= 255, Default: 20, Incr: 1 |
 | Priority Sample Time (ms)   | Byte           | 320         | 8        | 3 <= x*250 <= 31, Default: 8, Incr: 1  |
@@ -61,10 +75,18 @@
 | 01    | Basic       |
 | 02    | Enhanced    |
 
-*Rx Ref Frequency:*
+*Tx/Rx Ref Frequency:*
 
 | Value | Description |
 |------:|:------------|
 | 00    | Low (default) |
 | 01    | Medium      |
 | 02    | High        |
+
+*Admin Criteria:*
+
+| Value | Description |
+|------:|:------------|
+| 00    | Always (default) |
+| 01    | Channel Free|
+| 02    | Color Code  |
