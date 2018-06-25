@@ -50,12 +50,14 @@
 | Rx Group List Index         | Byte           | 96          | 8        | Default: 0                             |
 | Fixed                       | Byte           | 104         | 8        | `0x00` when unset, `0x01` when set     |
 | Analog Decode               | BitSet         | 112         | 8        | 0-7 can be set independently           |
-
-| Signal Hold Time (ms)       | Byte           | 312         | 8        | 2 <= x*25 <= 255, Default: 20, Incr: 1 |
-| Priority Sample Time (ms)   | Byte           | 320         | 8        | 3 <= x*250 <= 31, Default: 8, Incr: 1  |
-| Fixed                       | Fixed          | 328         | 8        | `FF`                                   |
-| Channel Index (x31)         | UInt16LE       | 336+(x*31)  | 16       | Little Endian, Default: 0x0000 (None)  |
-
+| Fixed                       | Byte           | 120         | 8        | `0xFF`                                 |
+| Rx Frequency                | BCD LE         | 128         | 32       | `XXX.YYYYY`, Default: `0xFFFFFFFF`     |
+| Tx Frequency                | BCD LE         | 160         | 32       | `XXX.YYYYY`, Default: `0xFFFFFFFF`     |
+| CTCSS/DCS Decoding          | Tone BCD       | 192         | 16       | See Table                              |
+| CTCSS/DCS Encoding          | Tone BCD       | 208         | 16       | See Table                              |
+| Rx Signaling System         | Byte           | 224         | 8        | See Table                              |
+| Tx Signaling System         | Byte           | 232         | 8        | See Table                              |
+| Fixed                       | Byte           | 240         | 16       | `0xFFFF`                               |
 | Channel Name                | UTF16Le        | 256         | 256      | Default: 0                             |
 
 *Mode:*
@@ -90,3 +92,19 @@
 | 00    | Always (default) |
 | 01    | Channel Free|
 | 02    | Color Code  |
+
+*CTCSS/DCS Encoding:*
+
+| Value | Description |
+|------:|:------------|
+| `0xFFFF`| Unset (default) |
+| `0x{0..7}YYY` | CTCSS `YYY.Y` (Hz) |
+| `0x8ZZZ` | DCS D`ZZZ`N |
+| `0xCZZZ` | DCS D`ZZZ`I |
+
+*Rx/Tx Signaling System:*
+
+| Value | Description |
+|------:|:------------|
+| 00    | None (default) |
+| 1-4   | DTMF System Index |
