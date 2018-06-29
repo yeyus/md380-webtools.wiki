@@ -28,7 +28,7 @@
 | Key Index                   | Bit            | 16          | 4        | 0 to 15 (basic), 0 to 7 (enhanced), default: 0 |
 | Privacy Type                | Bit            | 20          | 2        | See Table                              |
 | Private Call Confirmed      | Bit            | 22          | 1        | 0: Off (default), 1: On                |
-| Data Call Confirmed         | Bit            | 23          | 1        | 0: On (default), 1: Off                |
+| Data Call Confirmed         | Bit            | 23          | 1        | 0: Off (default), 1: On                |
 | Rx Ref Frequency            | Bit            | 24          | 2        | See Table                              |
 | Fixed                       | Bit            | 26          | 1        | `0b0`                                    |
 | Emergency Alarm Ack         | Bit            | 27          | 1        | 0: Off (default), 1: On                |
