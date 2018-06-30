@@ -34,7 +34,7 @@
 | Lone Worker Reminder Time | Binary | 648     | 8        | time(s) = X, where 0 <= X <= 255               |
 | Scan Digital Hang Time | Binary | 664        | 8        | time(ms) = X * 100, where 5 <= X <= 100 , default 10 |
 | Scan Analog Hang Time | Binary | 672         | 8        | time(ms) = X * 100, where 5 <= X <= 100 , default 10 |
-| ?                   | ?        | 680         | 8        | ?                                              |
+| Back Light Time (s) | Byte     | 680         | 8        | 0 => Always, 1 => 5, 2 => 10, 3 => 15              |
 | Keypad Lock Time    | Binary   | 688         | 8        | 1=5s, 2=10s, 3=15s, 0xFF=manual                |
 | Operation mode      | Binary   | 696         | 8        | 0 = MR, 0xFF = Channel                         |
 | Power On Password   | Reverse BCD | 704      | 32       | 8 digits                                       |
