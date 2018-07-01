@@ -8,7 +8,7 @@
 
 | Name                | Type           | Offset bytes| Len bytes | Notes                                          |
 |:--------------------|:---------------|------------:|---------:|:-----------------------------------------------|
-| Model Name          | String         | 0x0         | 6        | "MD390\0" null terminated string                                       |
+| Model Name          | String         | 0x0         | 6        | See table                                      |
 | unknown             | ?              | 0x10        | 1        | ```20```, ```21``` in MD2017 |
 | Band 1 index        | binary         | 0x11        | 1        | [Band encoding](https://github.com/yeyus/md380-webtools/wiki/MD380-390-Codeplug-format#band-encoding) |
 | Band 2 index        | binary         | 0x12        | 1        | [Band encoding](https://github.com/yeyus/md380-webtools/wiki/MD380-390-Codeplug-format#band-encoding) |
@@ -23,6 +23,14 @@
 | CPS Software Ver.   | BCD            | 0x2108      | 4        | 0x00 0x01 0x03 0x06 => "V01.36" |
 
 ** Unique Device ID **: Composition rule is reverse(UDID2) + "00" + integer(UDID1)
+
+### Model Name
+
+| Value             | Radio Model   |
+|-------------------|---------------|
+| MD390             | MD390         |
+| 2017              | MD-2017       |
+| DR780             | ?             |
 
 ### Band encoding
 
